@@ -22,7 +22,7 @@
     ],
     "source": {
         "type": "git",
-        "url": "https://github.com/goobemaster/vagrant-lamp-stack-starter.git",
+        "url": "https://github.com/goobemaster/kodenkel-vagrant-lamp-stack-starter.git",
         "reference": "main"
     },
 
