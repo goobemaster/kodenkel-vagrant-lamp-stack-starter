@@ -1,0 +1,51 @@
+{
+    "name": "kodenkel/vagrant-lamp-stack-starter",
+    "description": "Project boilerplate for LAMP stack with VirtualBox backed Vagrant development workflow.",
+    "version": "1.0.0",
+    "type": "metapackage",
+    "homepage": "http://www.kodenkel.com/",
+    "readme": "../readme.md",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Gabor Major",
+            "email": "info@kodenkel.com",
+            "homepage": "http://www.kodenkel.com/",
+            "role": "Developer"
+        }
+    ],
+    "funding": [
+        {
+            "type": "buymeacoffee",
+            "url": "https://buymeacoffee.com/kodenkel"
+        }
+    ],
+    "source": {
+        "type": "git",
+        "url": "https://github.com/goobemaster/vagrant-lamp-stack-starter.git",
+        "reference": "main"
+    },
+
+    "autoload": {
+        "psr-4": {
+            "kodenkel\\": "app/"
+        }
+    },
+
+    "require": {
+        "php": ">=8.4.28",
+
+        "ext-mbstring": "*",
+        "ext-json": "*",
+        "ext-xml": "*",
+        "ext-dom": "*",
+        "flightphp/core": "^3.19"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.4"
+    },
+
+    "suggest": {
+        "monolog/monolog": "Allows more advanced logging"
+    }
+}

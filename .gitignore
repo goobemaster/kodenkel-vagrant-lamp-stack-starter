@@ -1,0 +1,111 @@
+# Linux
+.Trash-*
+**/.Trash-*
+.fuse_hidden*
+directory
+.nfs*
+
+# Mac
+.DS_Store
+**/.DS_Store
+.AppleDouble
+**/.AppleDouble
+.LSOverride
+**/.LSOverride
+
+# Windows
+Thumbs.db
+**/Thumbs.db*
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+$RECYCLE.BIN/
+**/$RECYCLE.BIN/
+[Dd]esktop.ini
+ehthumbs.db
+ehthumbs_vista.db
+
+# Vagrant
+.vagrant/
+*.box
+
+# Composer
+composer.phar
+**/composer.phar
+vendor/
+**/vendor/
+
+# General
+log/
+**/log/
+*.log
+**/*.log
+npm-debug.log*
+pids
+*.pid
+*.seed
+lib-cov
+coverage
+.nyc_output
+coverage.*
+
+# Backup
+*.bak
+*.gho
+*.ori
+*.orig
+*.tmp
+
+# VS Code / Codium
+.history/
+/.vscode
+
+# WebStorm
+.idea/
+
+# vi
+*~
+
+# PHP
+.php_cs.cache
+.phpstan.cache
+.psalm.cache
+php_errors.log
+var/cache/*
+var/logs/*
+var/sessions/*
+xdebug.log
+.pdepend/
+.phpcbf/
+.phpcpd/
+.phpcs/
+.phpdcd/
+.phploc/
+.phpmd/
+.phpmetrics/
+.phpstan/
+.psalm/
+docs/
+phpdoc/
+sess_*
+uploads/
+.phpunit.cache
+.phpunit.result.cache
+
+# JS / TypeScript
+*.tsbuildinfo
+build/
+dist/
+lib/
+lib/*.js
+node_modules
+.npm
+.node_repl_history
+typings/
+*.map
+coverage-reports
+coverage/
+spec-reports
+test-reports
