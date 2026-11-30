@@ -90,7 +90,7 @@ Try http://base.localhost:8000/json for a json response.
 
 ### Restart
 
-Connect to the Vagrant box via ````vagrant ssh```` then run ````sudo systemctl restart````
+Connect to the Vagrant box via ````vagrant ssh```` then run ````sudo systemctl restart apache````
 
 ## MariaDB
 
@@ -113,3 +113,7 @@ To manage the database connect to the Vagrant box via ````vagrant ssh```` and us
 - [HeidiSQL](https://www.heidisql.com/)
 
 Alternatively, if you prefer a classic, web based solution integrate [phpMyAdmin](https://www.phpmyadmin.net/) to the Vagrant provisioning script.
+
+### Restart
+
+Connect to the Vagrant box via ````vagrant ssh```` then run ````sudo systemctl restart mariadb````
