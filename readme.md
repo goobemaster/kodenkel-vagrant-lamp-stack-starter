@@ -90,7 +90,7 @@ Try http://base.localhost:8000/json for a json response.
 
 ### Restart
 
-Connect to the Vagrant box via ````vagrant ssh```` then run ````sudo systemctl restart apache````
+Connect to the Vagrant box via ````vagrant ssh```` then run ````sudo systemctl restart apache2````
 
 ## MariaDB
 
