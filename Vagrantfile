@@ -6,6 +6,10 @@ Vagrant.configure("2") do |config|
     config.vm.network "forwarded_port", guest: 8000, host: 8000 # Apache
     config.vm.network "forwarded_port", guest: 3306, host: 3306 # MariaDB
     config.vm.synced_folder "./shared_source", "/vagrant/shared_source", type: "virtualbox"
+    config.vm.synced_folder "./shared_source/writable", "/vagrant/shared_source/writable", :mount_options => ["dmode=777", "fmode=666"]
+
+    config.vbguest.auto_update = true
+    config.vbguest.allow_downgrade = true
 
     # Provisioning script
     config.vm.provision "shell", inline: <<-SHELL
@@ -20,6 +24,7 @@ Vagrant.configure("2") do |config|
         export VAGRANT_DIR=/vagrant
         export SOURCE_DIR=$VAGRANT_DIR/shared_source
         export PUBLIC_DIR=$SOURCE_DIR/public
+        export WRITABLE_DIR=$SOURCE_DIR/writable
         export MARIADB_DEV_USER=developer
         export MARIADB_DEV_PASSWORD=RFZY7wNxraEGvkxuGMjUnkqXwM
 

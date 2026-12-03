@@ -28,8 +28,15 @@
 
     "autoload": {
         "psr-4": {
-            "kodenkel\\": "app/"
+            "app\\core\\": "core/",
+            "app\\": "app/"
         }
+    },
+
+    "scripts": {
+        "test": [
+            "phpunit --colors tests/*.php"
+        ]
     },
 
     "require": {
@@ -39,10 +46,12 @@
         "ext-json": "*",
         "ext-xml": "*",
         "ext-dom": "*",
-        "flightphp/core": "^3.19"
+
+        "flightphp/core": "^3.19",
+        "katzgrau/klogger": "^1.2"
     },
     "require-dev": {
-        "phpunit/phpunit": "^13.4"
+        "phpunit/phpunit": "^12.5"
     },
 
     "suggest": {
