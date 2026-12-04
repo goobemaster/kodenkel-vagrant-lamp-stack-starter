@@ -3,22 +3,22 @@
 namespace app;
 
 use Flight;
-use app\core\LoggerWrapper;
+use app\core\BaseApplication;
 
-class Application {
-    public function __construct(LoggerWrapper $logger) {
-        Flight::route('/', function() use ($logger) {
+class Application extends BaseApplication {
+    public function init() {
+        Flight::route('/', function() {
             echo 'Hello World!';
 
-            $logger->debug('Served a text "Hello World"');
+            $this->logger->debug('Served a text "Hello World"');
         });
 
-        Flight::route('/json', function() use ($logger) {
+        Flight::route('/json', function() {
             Flight::json([
                 'hello' => 'world'
             ]);
 
-            $logger->kritikal('Served a json "Hello World"');
+            $this->logger->kritikal('Served a json "Hello World"');
         });
 
         Flight::start();

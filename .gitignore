@@ -109,3 +109,7 @@ coverage-reports
 coverage/
 spec-reports
 test-reports
+
+# Deployment
+
+*.env
